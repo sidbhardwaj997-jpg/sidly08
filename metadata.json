@@ -1,0 +1,6 @@
+{
+  "name": "Orane Consulting — SAP SuccessFactors Recruiting Management",
+  "description": "Enterprise Recruiting Management prototype for Orane Consulting simulating SAP SuccessFactors workflows, automated AI skill-match scoring, interview scorecards, offer letter generation, and dynamic recruitment analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
